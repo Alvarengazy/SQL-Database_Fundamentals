@@ -22,7 +22,7 @@ Um estudo prático de SQL e bancos de dados relacionais utilizando PostgreSQL.
 <details open>
 <summary><h2>🇺🇸 English</h2></summary>
 
-## About the project
+## 📌 About the project
 
 This project documents my completed foundational study of SQL and PostgreSQL.
 
@@ -30,7 +30,7 @@ The goal was to understand how relational databases store, organize, and manipul
 
 The project focused on a single table and the essential data operations, establishing a solid foundation for future SQL and database studies.
 
-## What you will find here
+## 📚 What you will find here
 
 - **Database structure** — create tables and define columns, data types, and constraints.
 - **Data manipulation** — insert, retrieve, update, and delete records.
@@ -39,7 +39,7 @@ The project focused on a single table and the essential data operations, establi
 - **Basic aggregation** — count records using aggregate functions.
 - **Practical SQL scripts** — commands developed and tested throughout the study.
 
-## 1. Creating a table — `CREATE TABLE`
+## 🏗️ 1. Creating a table — `CREATE TABLE`
 
 A table stores related information in rows and columns.
 
@@ -62,7 +62,7 @@ CREATE TABLE rotina (
 | `BOOLEAN` | Stores `TRUE` or `FALSE` |
 | `DEFAULT FALSE` | Uses `FALSE` when no value is provided |
 
-## 2. Inserting data — `INSERT`
+## ➕ 2. Inserting data — `INSERT`
 
 The `INSERT INTO` command adds new records to a table.
 
@@ -80,7 +80,7 @@ VALUES ('Learn PostgreSQL');
 
 In this example, PostgreSQL generates the ID and sets `concluida` to `FALSE`.
 
-## 3. Retrieving data — `SELECT`
+## 🔍 3. Retrieving data — `SELECT`
 
 The `SELECT` command retrieves information from a table.
 
@@ -97,7 +97,7 @@ SELECT titulo, concluida
 FROM rotina;
 ```
 
-## 4. Filtering records — `WHERE`
+## 🎯 4. Filtering records — `WHERE`
 
 The `WHERE` clause filters records according to a condition.
 
@@ -126,7 +126,7 @@ WHERE concluida = FALSE
 OR id = 2;
 ```
 
-## 5. Sorting results — `ORDER BY`
+## ↕️ 5. Sorting results — `ORDER BY`
 
 The `ORDER BY` clause organizes query results.
 
@@ -145,7 +145,7 @@ SELECT * FROM rotina
 ORDER BY titulo ASC;
 ```
 
-## 6. Limiting results — `LIMIT`
+## 🔢 6. Limiting results — `LIMIT`
 
 The `LIMIT` clause restricts the number of records returned.
 
@@ -157,7 +157,7 @@ LIMIT 1;
 
 This query returns at most one record after sorting.
 
-## 7. Searching text — `LIKE`
+## 🔎 7. Searching text — `LIKE`
 
 The `LIKE` operator searches for text patterns.
 
@@ -181,7 +181,7 @@ SELECT * FROM rotina
 WHERE titulo ILIKE '%sql%';
 ```
 
-## 8. Counting records — `COUNT`
+## 🧮 8. Counting records — `COUNT`
 
 The `COUNT` function returns the number of records matching a query.
 
@@ -198,7 +198,7 @@ WHERE concluida = FALSE;
 
 `COUNT(*)` counts rows; it does not return the complete records.
 
-## 9. Updating data — `UPDATE`
+## ✏️ 9. Updating data — `UPDATE`
 
 The `UPDATE` command modifies existing records.
 
@@ -212,7 +212,7 @@ The `WHERE` clause identifies which record should be updated.
 
 Without a `WHERE` clause, every record in the table would be updated.
 
-## 10. Deleting data — `DELETE`
+## 🗑️ 10. Deleting data — `DELETE`
 
 The `DELETE` command removes records from a table.
 
@@ -225,7 +225,7 @@ The table structure remains after deleting a record.
 
 **Important:** Always check the `WHERE` condition before executing an `UPDATE` or `DELETE`.
 
-## Important SQL principles
+## 💡 Important SQL principles
 
 - SQL commands are terminated with a semicolon (`;`).
 - Text values are written using single quotes.
@@ -242,7 +242,7 @@ The table structure remains after deleting a record.
 <details>
 <summary><h2>🇧🇷 Português</h2></summary>
 
-## Sobre o projeto
+## 📌 Sobre o projeto
 
 Este projeto documenta a conclusão do meu estudo dos fundamentos de SQL utilizando PostgreSQL.
 
@@ -250,7 +250,7 @@ O objetivo foi compreender como bancos de dados relacionais armazenam, organizam
 
 O projeto concentrou-se em uma única tabela e nas operações essenciais de manipulação de dados, estabelecendo uma base sólida para os próximos estudos de SQL e bancos de dados.
 
-## O que você encontrará aqui
+## 📚 O que você encontrará aqui
 
 - **Estrutura de banco de dados** — criação de tabelas, colunas, tipos de dados e restrições.
 - **Manipulação de dados** — inserir, consultar, atualizar e excluir registros.
@@ -259,7 +259,7 @@ O projeto concentrou-se em uma única tabela e nas operações essenciais de man
 - **Agregação básica** — contar registros com funções de agregação.
 - **Scripts SQL práticos** — comandos desenvolvidos e testados durante os estudos.
 
-## 1. Criando uma tabela — `CREATE TABLE`
+## 🏗️ 1. Criando uma tabela — `CREATE TABLE`
 
 Uma tabela armazena informações relacionadas em linhas e colunas.
 
@@ -282,7 +282,7 @@ CREATE TABLE rotina (
 | `BOOLEAN` | Armazena `TRUE` ou `FALSE` |
 | `DEFAULT FALSE` | Define `FALSE` quando nenhum valor é informado |
 
-## 2. Inserindo dados — `INSERT`
+## ➕ 2. Inserindo dados — `INSERT`
 
 O comando `INSERT INTO` adiciona novos registros à tabela.
 
@@ -300,7 +300,7 @@ VALUES ('Aprender PostgreSQL');
 
 Nesse exemplo, o PostgreSQL gera o ID e define `concluida` como `FALSE`.
 
-## 3. Consultando dados — `SELECT`
+## 🔍 3. Consultando dados — `SELECT`
 
 O comando `SELECT` recupera informações de uma tabela.
 
@@ -317,7 +317,7 @@ SELECT titulo, concluida
 FROM rotina;
 ```
 
-## 4. Filtrando registros — `WHERE`
+## 🎯 4. Filtrando registros — `WHERE`
 
 A cláusula `WHERE` filtra registros de acordo com uma condição.
 
@@ -346,7 +346,7 @@ WHERE concluida = FALSE
 OR id = 2;
 ```
 
-## 5. Ordenando resultados — `ORDER BY`
+## ↕️ 5. Ordenando resultados — `ORDER BY`
 
 A cláusula `ORDER BY` organiza os resultados da consulta.
 
@@ -365,7 +365,7 @@ SELECT * FROM rotina
 ORDER BY titulo ASC;
 ```
 
-## 6. Limitando resultados — `LIMIT`
+## 🔢 6. Limitando resultados — `LIMIT`
 
 A cláusula `LIMIT` restringe a quantidade de registros retornados.
 
@@ -377,7 +377,7 @@ LIMIT 1;
 
 Essa consulta retorna no máximo um registro após a ordenação.
 
-## 7. Pesquisando textos — `LIKE`
+## 🔎 7. Pesquisando textos — `LIKE`
 
 O operador `LIKE` pesquisa padrões dentro de textos.
 
@@ -401,7 +401,7 @@ SELECT * FROM rotina
 WHERE titulo ILIKE '%sql%';
 ```
 
-## 8. Contando registros — `COUNT`
+## 🧮 8. Contando registros — `COUNT`
 
 A função `COUNT` retorna a quantidade de registros que correspondem à consulta.
 
@@ -418,7 +418,7 @@ WHERE concluida = FALSE;
 
 O `COUNT(*)` conta as linhas; ele não retorna os registros completos.
 
-## 9. Atualizando dados — `UPDATE`
+## ✏️ 9. Atualizando dados — `UPDATE`
 
 O comando `UPDATE` modifica registros existentes.
 
@@ -432,7 +432,7 @@ A cláusula `WHERE` identifica qual registro deve ser atualizado.
 
 Sem `WHERE`, todos os registros da tabela seriam atualizados.
 
-## 10. Excluindo dados — `DELETE`
+## 🗑️ 10. Excluindo dados — `DELETE`
 
 O comando `DELETE` remove registros de uma tabela.
 
@@ -445,7 +445,7 @@ A estrutura da tabela permanece após a exclusão de um registro.
 
 **Importante:** Sempre confira a condição `WHERE` antes de executar um `UPDATE` ou `DELETE`.
 
-## Princípios importantes de SQL
+## 💡 Princípios importantes de SQL
 
 - Os comandos SQL são finalizados com ponto e vírgula (`;`).
 - Valores de texto são escritos entre aspas simples.
@@ -475,14 +475,14 @@ A estrutura da tabela permanece após a exclusão de um registro.
 - [x] Search text with `LIKE` / Pesquisar textos com `LIKE`
 - [x] Count records with `COUNT` / Contar registros com `COUNT`
 
-**Project status: Completed.** The planned SQL fundamentals have been studied and practiced.
+🏁 **Project status: Completed.** The planned SQL fundamentals have been studied and practiced.
 
-**Status do projeto: Concluído.** Os fundamentos de SQL planejados foram estudados e praticados.
+🏁 **Status do projeto: Concluído.** Os fundamentos de SQL planejados foram estudados e praticados.
 
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 SQL/
