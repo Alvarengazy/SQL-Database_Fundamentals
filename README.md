@@ -10,7 +10,7 @@ Um estudo prático de SQL e bancos de dados relacionais utilizando PostgreSQL.
 
 ![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1)
 ![Language](https://img.shields.io/badge/Language-SQL-orange)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 ![Documentation](https://img.shields.io/badge/Documentation-Bilingual-blue)
 
 [English](#-english) · [Português](#-português) · [Roadmap](#-roadmap) · [Project Structure](#-project-structure)
@@ -24,11 +24,11 @@ Um estudo prático de SQL e bancos de dados relacionais utilizando PostgreSQL.
 
 ## About the project
 
-This project documents my practical learning journey with SQL and PostgreSQL.
+This project documents my completed foundational study of SQL and PostgreSQL.
 
-The goal is to understand how relational databases store, organize, and manipulate information through SQL commands.
+The goal was to understand how relational databases store, organize, and manipulate information through SQL commands.
 
-The project begins with a single table and basic data operations, building a foundation for future studies involving relationships between tables and database integration with Spring Boot.
+The project focused on a single table and the essential data operations, establishing a solid foundation for future SQL and database studies.
 
 ## What you will find here
 
@@ -244,11 +244,11 @@ The table structure remains after deleting a record.
 
 ## Sobre o projeto
 
-Este projeto documenta minha jornada prática de aprendizado de SQL utilizando PostgreSQL.
+Este projeto documenta a conclusão do meu estudo dos fundamentos de SQL utilizando PostgreSQL.
 
-O objetivo é compreender como bancos de dados relacionais armazenam, organizam e manipulam informações por meio de comandos SQL.
+O objetivo foi compreender como bancos de dados relacionais armazenam, organizam e manipulam informações por meio de comandos SQL.
 
-O estudo começa com uma única tabela e operações básicas, construindo uma base para os próximos conteúdos: relacionamentos entre tabelas e integração com Spring Boot.
+O projeto concentrou-se em uma única tabela e nas operações essenciais de manipulação de dados, estabelecendo uma base sólida para os próximos estudos de SQL e bancos de dados.
 
 ## O que você encontrará aqui
 
@@ -474,16 +474,11 @@ A estrutura da tabela permanece após a exclusão de um registro.
 - [x] Limit query results / Limitar resultados
 - [x] Search text with `LIKE` / Pesquisar textos com `LIKE`
 - [x] Count records with `COUNT` / Contar registros com `COUNT`
-- [ ] Organize project scripts / Organizar os scripts do projeto
-- [ ] Complete the project README / Finalizar o README do projeto
 
-### Relational SQL / SQL Relacional
+**Project status: Completed.** The planned SQL fundamentals have been studied and practiced.
 
-- [ ] Create related tables / Criar tabelas relacionadas
-- [ ] Understand foreign keys / Entender chaves estrangeiras
-- [ ] Query multiple tables with `JOIN` / Consultar múltiplas tabelas com `JOIN`
-- [ ] Group results with `GROUP BY` / Agrupar resultados com `GROUP BY`
-- [ ] Use aggregate functions / Utilizar funções de agregação
+**Status do projeto: Concluído.** Os fundamentos de SQL planejados foram estudados e praticados.
+
 
 ---
 
